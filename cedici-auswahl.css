@@ -1,0 +1,9 @@
+.curation-home .a-home-hero{display:block;padding-block:clamp(4.25rem,8vw,8rem) var(--a-space)}
+.curation-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.5rem clamp(3rem,9vw,10rem);align-items:center;padding-block:var(--a-space)}
+.curation-copy h2{font-size:clamp(3.4rem,7vw,7.4rem);margin-bottom:1.35rem}
+.curation-copy .a-link{margin-top:1.3rem}
+.curation-cover img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 56%}
+@media(max-width:720px){.curation-feature{grid-template-columns:1fr;gap:1.75rem}.curation-cover img{aspect-ratio:4/5}}
+
+.curation-wide{margin-block:0 clamp(3rem,6vw,6rem);max-width:52rem}
+.curation-wide img{width:100%;height:auto}

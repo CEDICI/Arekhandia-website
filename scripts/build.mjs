@@ -44,7 +44,7 @@ for (const file of routes) {
   await fs.mkdir(path.dirname(destination), { recursive: true });
   await fs.copyFile(file, destination);
 }
-for (const file of ['atelier.css', 'atelier.js', 'service-led.css', 'service-led.js', 'sitemap.xml', 'robots.txt', 'CNAME', '.nojekyll']) {
+for (const file of ['arekhandia-air.css', 'arekhandia-air.js', 'gymcompare-social.css', 'alpine-case.css', 'alpine-case.js', 'main.js', 'styles.css', 'atelier.css', 'atelier.js', 'service-led.css', 'service-led.js', 'sitemap.xml', 'robots.txt', 'CNAME', '.nojekyll']) {
   try { await fs.copyFile(path.join(root, file), path.join(output, file)); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 }
 await fs.cp(path.join(root, 'assets'), path.join(output, 'assets'), { recursive: true });

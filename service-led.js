@@ -4,7 +4,9 @@
     'brand-identity': 'Brand Identity',
     'digital-experiences': 'Digital Experiences',
     'creative-direction': 'Creative Direction',
-    'brand-transformation': 'Brand Transformation'
+    'brand-transformation': 'Brand Transformation',
+    'content-creation': 'Content Creation',
+    'visualisierung': 'Grafik & Visualisierung'
   };
   const form = document.getElementById('contactForm');
   if (!form) return;

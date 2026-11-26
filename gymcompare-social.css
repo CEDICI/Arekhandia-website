@@ -1,0 +1,83 @@
+/* Keep each campaign poster at its native aspect ratio. */
+.gym-social {
+  border-top: 1px solid var(--a-line);
+}
+.gym-social-intro {
+  display: grid;
+  grid-template-columns: 1.18fr .82fr;
+  gap: clamp(1.25rem, 5vw, 5rem);
+  align-items: end;
+  max-width: 65rem;
+  margin: 0 auto clamp(2.25rem, 5vw, 4.75rem);
+}
+.gym-social-intro .a-kicker {
+  margin: 0 0 .85rem;
+}
+.gym-social-intro h2 {
+  font-size: clamp(2.65rem, 6vw, 5.4rem);
+  line-height: .98;
+  letter-spacing: -.062em;
+  color: var(--a-forest);
+}
+.gym-social-intro > p {
+  color: var(--a-muted);
+  max-width: 36ch;
+  margin: 0 0 .9rem;
+}
+.gym-social-gallery {
+  max-width: 65rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.25rem, 3.6vw, 3.4rem);
+  row-gap: clamp(2.4rem, 6vw, 5.4rem);
+  align-items: start;
+}
+.gym-social-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+.gym-social-gallery a {
+  display: block;
+  outline-offset: 5px;
+  background: var(--a-ivory);
+}
+.gym-social-gallery a:focus-visible {
+  outline: 2px solid var(--a-forest);
+}
+.gym-social-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.gym-social-gallery figcaption {
+  color: var(--a-muted);
+  text-align: left;
+}
+@media (max-width: 43rem) {
+  .gym-social-intro,
+  .gym-social-gallery {
+    grid-template-columns: 1fr;
+  }
+  .gym-social-intro h2,
+  .gym-social-intro > p {
+    margin-bottom: 0;
+  }
+}
+
+.gym-intro-actions {
+  display: grid;
+  gap: .8rem;
+  justify-items: start;
+}
+.gym-intro .gym-intro-actions .button {
+  color: #fff;
+  background: var(--a-forest);
+  border-color: var(--a-forest);
+}
+.gym-intro .gym-intro-actions .text-link {
+  color: var(--a-forest);
+}
+#gym-social-title {
+  scroll-margin-top: 7rem;
+}
